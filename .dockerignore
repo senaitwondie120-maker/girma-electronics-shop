@@ -1,0 +1,10 @@
+.git/
+.idea/
+*.iml
+*.log
+*.md
+backend/target/
+backend/data/
+backend/src/main/resources/application.properties
+frontend/node_modules/
+frontend/dist/

@@ -1,0 +1,14 @@
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+
+# Backend build & local secrets
+backend/target/
+backend/data/
+backend/src/main/resources/application.properties
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
